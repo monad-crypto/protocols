@@ -1,0 +1,21 @@
+{
+    "name": "BTR",
+    "description": "Oracle-priced multi-asset AMM where LPs deposit a single token and pool prices center on an external mark",
+    "live": true,
+    "categories": [
+        "DeFi::DEX"
+    ],
+    "addresses": {
+        // V1 PoolFactory and its official pool
+        "PoolFactoryV1": "0xbbbbbbbbbd5e955E20F323cA1F95f8191fD0E0BF",
+        "PoolV1": "0xbbbbbbb04f5b762A4CdD1d89E341e2537e3267e4",
+        // V2 PoolFactory and its official pool
+        "PoolFactoryV2": "0xbbbbbbb16b9B5Fa94AD8CD35e696bEA55DB9C8B0",
+        "PoolV2": "0xbbbbbbbd7060b1CED79c381eAD40d73FcB9Ae0C6"
+    },
+    "links": {
+        "project": "https://btr.markets",
+        "twitter": "https://x.com/BTRProtocol",
+        "github": "https://github.com/btr-protocol"
+    }
+}
