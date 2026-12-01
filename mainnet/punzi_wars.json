@@ -1,0 +1,18 @@
+{
+  "name": "PUNZI WARS",
+  "description": "PUNZI WARS is an on-chain game and experiment: 64 immutable, ownerless bonding-curve token markets on 21 chains (plus Base), all competing on one public leaderboard. On Monad, the market is PUNZI-MON, which takes MON as collateral.",
+  "categories": [
+    "Gaming::Games"
+  ],
+  "addresses": {
+    "PUNZI-MON": "0xE56b91FEC4d59A67e19C44A43C95D1E45ebaDa55",
+    "FactoryNative": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+    "FactoryErc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55",
+    "PHSolver": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55"
+  },
+  "links": {
+    "project": "https://punzi.xyz",
+    "github": "https://github.com/PUNZIWARS/punzi",
+    "docs": "https://punzi.xyz/whitepaper/"
+  }
+}
