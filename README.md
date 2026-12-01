@@ -109,7 +109,7 @@ git push origin your-protocol/your-branch-name
 3. Select your branch as the source and the target branch (`main`)
 4. Fill in the PR title and description
 5. Add reviewer(s)
-   * See [CODEOWNERS](.github/CODEOWNERS) for the Monad Foundation reviewers.
+   * See [CODEOWNERS](.github/CODEOWNERS) for the list of Monad Foundation reviewers.
 6. Click "Create pull request"
 
 Note that there are `GitHub Workflow rules` that verify that:
