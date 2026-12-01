@@ -8,7 +8,7 @@ metadata file as details change.
 
 ## Contributing
 
-Please create a fork of this repository in your own github account (personal or company), push your changes to that fork, and then make a pull request from that fork which contributes back to monad-crypto/protocols:main.
+Please create a fork of this repository in your own github account (personal or company), push your changes to that fork, and then make a pull request from that fork which contributes back to monad-xyz/protocols:main.
 
 Please make best efforts to verify your contracts on https://monadvision.com/ where possible, and let us know if you are running into issues with contract verification.
 
@@ -18,8 +18,8 @@ For each network (`mainnet`, `testnet`), there is one json per protocol.
 
 Additionally, a summary csv is generated per network automatically.
 
-* Mainnet: [summary csv](https://raw.githubusercontent.com/monad-crypto/protocols/refs/heads/main/protocols-mainnet.csv) | [individual protocols](https://github.com/monad-crypto/protocols/tree/main/mainnet)
-* Testnet: [summary csv](https://raw.githubusercontent.com/monad-crypto/protocols/refs/heads/main/protocols-testnet.csv) | [individual protocols](https://github.com/monad-crypto/protocols/tree/main/testnet)
+* Mainnet: [summary csv](https://raw.githubusercontent.com/monad-xyz/protocols/refs/heads/main/protocols-mainnet.csv) | [individual protocols](https://github.com/monad-xyz/protocols/tree/main/mainnet)
+* Testnet: [summary csv](https://raw.githubusercontent.com/monad-xyz/protocols/refs/heads/main/protocols-testnet.csv) | [individual protocols](https://github.com/monad-xyz/protocols/tree/main/testnet)
 
 For a list of infra providers supporting Monad, see [Docs -> Tooling and Infrastructure](https://docs.monad.xyz/tooling-and-infra/).
 
@@ -109,7 +109,7 @@ git push origin your-protocol/your-branch-name
 3. Select your branch as the source and the target branch (`main`)
 4. Fill in the PR title and description
 5. Add reviewer(s)
-   * check below for the list of Monad Foundation reviewers 
+   * See [CODEOWNERS](.github/CODEOWNERS) for the list of Monad Foundation reviewers.
 6. Click "Create pull request"
 
 Note that there are `GitHub Workflow rules` that verify that:
@@ -123,7 +123,7 @@ Please ensure your submission is passing before requesting a review.
 
 ## Categories
 
-The list of choices for the `category` field appears in [`categories.json`](categories.json) and
+The list of choices for the `categories` field appears in [`categories.json`](categories.json) and
 is also listed below. For ease of understanding, categories are organized by top-level sectors.
 
 Generally protocols will be associated with a single category, however more than one is 
