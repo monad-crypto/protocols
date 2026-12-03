@@ -1,0 +1,12 @@
+{
+    "name": "GitFi",
+    "description": "GitFi (gitfi.link) is a non-custodial app for swapping and bridging tokens across EVM networks and Solana. You review the route, the costs and the estimated amount, then confirm every transaction in your own wallet.",
+    "categories": [
+        "DeFi::Cross Chain"
+    ],
+    "addresses": {},
+    "links": {
+        "project": "https://gitfi.link/bridge/monad",
+        "twitter": "https://x.com/GitFiLink"
+    }
+}
